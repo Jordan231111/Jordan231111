@@ -34,4 +34,3 @@ runtime-instrumentation work, plus active AI model-evaluation contract work thro
 ## Contact
 
 - **Email** — yejordan@yahoo.com
-- **LinkedIn** — [jordan-ye-100b86237](https://www.linkedin.com/in/jordan-ye-100b86237/)
