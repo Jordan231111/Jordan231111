@@ -19,8 +19,8 @@ runtime-instrumentation work, plus active AI model-evaluation contract work thro
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jordan231111.vercel.app/api?username=jordan231111&show_icons=true&include_all_commits=true&count_private=true&show=reviews&theme=tokyonight&v=7" />
-  <img width="49%" alt="Jordan Ye's GitHub stats" src="https://github-readme-stats-jordan231111.vercel.app/api?username=jordan231111&show_icons=true&include_all_commits=true&count_private=true&show=reviews&theme=default&v=7" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?username=jordan231111&show_icons=true&include_all_commits=true&count_private=true&show=reviews&theme=tokyonight&v=7" />
+  <img width="49%" alt="Jordan Ye's GitHub stats" src="./assets/github-stats-light.svg?username=jordan231111&show_icons=true&include_all_commits=true&count_private=true&show=reviews&theme=default&v=7" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jordan231111.vercel.app/api/top-langs/?username=jordan231111&layout=compact&exclude_repo=BluestacksRoot%2CdiscordDataReflectionForAres&langs_count=8&card_width=403&theme=tokyonight&v=7" />
