@@ -4,8 +4,7 @@
 
 ### Native Android Instrumentation · ARM64 Systems · Rust Tooling · AI Model Evaluation
 
-<img src="https://count.getloli.com/@Jordan231111.github-profile?theme=rule34" alt="Pixel-art characters holding up the view count" /><br />
-<sub>Profile views</sub>
+<img src="https://count.getloli.com/@Jordan231111.github-profile?theme=rule34" alt="Pixel-art characters holding up the view count" />
 
 </div>
 
