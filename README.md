@@ -4,7 +4,8 @@
 
 ### Native Android Instrumentation · ARM64 Systems · Rust Tooling · AI Model Evaluation
 
-[![Portfolio](https://img.shields.io/badge/Game_Runtime_Portfolio-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jordan231111/android-game-runtime-portfolio)
+<img src="https://count.getloli.com/@Jordan231111.github-profile?theme=rule34" alt="Pixel-art characters holding up the view count" /><br />
+<sub>Profile views</sub>
 
 </div>
 
