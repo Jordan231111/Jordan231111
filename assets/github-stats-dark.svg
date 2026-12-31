@@ -8,7 +8,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jordan Ye's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 531, Total Commits  : 4002, Total PRs: 198, Total PRs Reviewed: 23, Total Issues: 618, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 533, Total Commits  : 4015, Total PRs: 198, Total PRs Reviewed: 23, Total Issues: 618, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -72,7 +72,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 18.739300630697915;
+        stroke-dashoffset: 18.58041836461815;
       }
     }
 
@@ -161,7 +161,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >531</text>
+      >533</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
